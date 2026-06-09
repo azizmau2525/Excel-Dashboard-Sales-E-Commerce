@@ -38,7 +38,7 @@ Excel • PivotTable • Data Visualization • KPI Tracking • Business Insigh
 3. Gunakan slicer `product_category`, `region`, `order_date` untuk filter data dinamis
 
 ## About Me
-Project ini dibuat untuk melatih skill Admin Sales Analyst: 
+Project ini dibuat untuk melatih skill Sales Analyst: 
 mengubah data mentah 1 tahun jadi dashboard + insight yang bisa bantu keputusan bisnis.
 
 Open for feedback & collaboration!
